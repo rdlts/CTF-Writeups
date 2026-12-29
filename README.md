@@ -1,5 +1,5 @@
 <pre>
-<img src="logo.svg" alt="Logo" />
+<img src="./logo.svg" alt="Logo" />
 
 I'll use just use this as a place to dump my writeups.
 

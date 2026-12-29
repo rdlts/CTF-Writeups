@@ -3,13 +3,13 @@
      xmlns:xhtml="http://www.w3.org/1999/xhtml"
      width="auto"
      height="auto"
-     viewBox="0 0 700 150">
+     viewBox="0 0 700 300">
 
-  <foreignObject x="0" y="0" width="700" height="150">
+  <foreignObject x="0" y="0" width="700" height="300">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <pre style="
         font-family: monospace;
-        font-size: 8px;
+        font-size: 14px;
         line-height: 1.2;
         white-space: pre;
         margin: 0;
