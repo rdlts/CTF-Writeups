@@ -16,6 +16,8 @@ Wait no why not just make my own flying debug mode?
 
 ![better](./actually-this-is-better.png)
 
+Basically, when I press jump and my Y-axis velocity is negative, it turns positive (sending me up), and do the opposite when I'm flying and pressed jump again.
+
 And just with a few flying up and down I can see the flag.
 
 ![flag](./yea.png)

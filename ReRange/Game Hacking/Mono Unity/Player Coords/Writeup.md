@@ -10,7 +10,9 @@ Alright, the challenge suggests me to change player coordinates with Cheat Engin
 
 ![noclip](./noclip.png)
 
-And just fly around a bit.
+Making movement change `transform.position` instead of `velocity` will make it so that the position of the player in the world moves, ignoring collisions and such.
+
+And just noclip around a bit.
 
 ![flag](./final.png)
 

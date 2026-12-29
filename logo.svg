@@ -1,0 +1,33 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xhtml="http://www.w3.org/1999/xhtml"
+     width="auto"
+     height="auto"
+     viewBox="0 0 700 150">
+
+  <foreignObject x="0" y="0" width="700" height="150">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <pre style="
+        font-family: monospace;
+        font-size: 8px;
+        line-height: 1.2;
+        white-space: pre;
+        margin: 0;
+      "><span style="color:#ff0000">                    .:+:.                   
+                   .*@#@*.                  
+                  :+@# #@+:                 
+        </span><span style="color:#a00000">.:+=:.   </span><span style="color:#ff0000">:+%@: :@%+:   </span><span style="color:#a00000">.:+=:.       
+       .*@# #@+.</span><span style="color:#ff0000">.+#@:   :@#+.</span><span style="color:#a00000">.+@# #@*.      
+      :+@#   #@%</span><span style="color:#ff0000">*@%:     :%@*</span><span style="color:#a00000">% @#   #@+:     
+ .::. +@#     #@</span><span style="color:#ff0000">#@:       :@#</span><span style="color:#a00000">@#     #@+ .::. 
+:+@#=*@#   </span><span style="color:#ff0000">.:+@#:           :#@+:.</span><span style="color:#a00000">   #@*=#@+:
+=@#  #@# </span><span style="color:#ff0000">.+#@%:               :%@#+.</span><span style="color:#a00000"> #@#  #@=
+:#@+  #@%</span><span style="color:#ff0000">*@%:                   :%@*</span><span style="color:#a00000">% @# +@#:
+ -*@#:.#@</span><span style="color:#ff0000">#@:                     :@#</span><span style="color:#a00000">@#.:#@*- 
+  </span><span style="color:#ff0000">.:=*#%@#%:                     :%#@%#*=:. 
+     .:-+*%@#+:.             .:+#@%*+-:.     
+         .:-=+*#%@@@@@@@@@@@%#*+=-:.         
+              ..::--=====--::..</span></pre>
+    </div>
+  </foreignObject>
+</svg>

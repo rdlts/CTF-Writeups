@@ -1,21 +1,5 @@
 <pre>
-<pre style="font-family: monospace; line-height: 1.2; white-space: pre; background: transparent;">
-<span style="color:#ff0000">                    .:+:.                   </span>
-<span style="color:#ff0000">                   .*@#@*.                  </span>
-<span style="color:#ff0000">                  :+@# #@+:                 </span>
-<span style="color:#a00000">        .:+=:.   </span><span style="color:#ff0000">:+%@: :@%+:   </span><span style="color:#a00000">.:+=:.       </span>
-<span style="color:#a00000">       .*@# #@+.</span><span style="color:#ff0000">.+#@:   :@#+.</span><span style="color:#a00000">.+@# #@*.      </span>
-<span style="color:#a00000">      :+@#   #@%</span><span style="color:#ff0000">*@%:     :%@*</span><span style="color:#a00000">% @#   #@+:     </span>
-<span style="color:#a00000"> .::. +@#     #@</span><span style="color:#ff0000">#@:       :@#</span><span style="color:#a00000">@#     #@+ .::. </span>
-<span style="color:#a00000">:+@#=*@#   </span><span style="color:#ff0000">.:+@#:           :#@+:.</span><span style="color:#a00000">   #@*=#@+:</span>
-<span style="color:#a00000">=@#  #@# </span><span style="color:#ff0000">.+#@%:               :%@#+.</span><span style="color:#a00000"> #@#  #@=</span>
-<span style="color:#a00000">:#@+  #@%</span><span style="color:#ff0000">*@%:                   :%@*</span><span style="color:#a00000">% @#  +@#:</span>
-<span style="color:#a00000"> -*@#:.#@</span><span style="color:#ff0000">#@:                     :@#</span><span style="color:#a00000">@#.:#@*- </span>
-<span style="color:#ff0000">  .:=*#%@#%:                     :%#@%#*=:. </span>
-<span style="color:#ff0000">     .:-+*%@#+:.             .:+#@%*+-:.     </span>
-<span style="color:#ff0000">         .:-=+*#%@@@@@@@@@@@%#*+=-:.         </span>
-<span style="color:#ff0000">              ..::--=====--::..              </span>
-</pre>
+<img src="logo.svg" alt="Logo" />
 
 I'll use just use this as a place to dump my writeups.
 
