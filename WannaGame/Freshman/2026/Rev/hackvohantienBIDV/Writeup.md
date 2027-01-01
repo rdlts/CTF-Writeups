@@ -1,5 +1,9 @@
 # hackvohantienBIDV
 
+### Date: 13/12/2026
+
+---
+
 **Challenge**: can you help me reverse this apk file ?
 
 **Author**: vtnam

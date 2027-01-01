@@ -4,6 +4,10 @@
 
 ---
 
+**Challenge**: You can have the flag… after you wait 1215752191 seconds.
+
+---
+
 Another ZIP `long_timer_1_elf.zip`, and as expected, `7z x long_timer_1_elf.zip` gives an ELF `long_timer_1`.
 
 Straight into IDA.

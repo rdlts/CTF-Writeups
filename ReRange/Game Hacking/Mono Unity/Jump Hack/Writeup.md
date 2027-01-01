@@ -4,6 +4,10 @@
 
 ---
 
+**Challenge**: Give yourself super jump to jump on top of the tall platform to find the flag.
+
+---
+
 A `ReArmed_Windows.zip` and `Extract here` seems to give the same game as the one in `Damage Hack`.
 
 ![goal](./goal.png)

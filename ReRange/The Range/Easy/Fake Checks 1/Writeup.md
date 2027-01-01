@@ -4,6 +4,10 @@
 
 ---
 
+**Challenge**: This program terminates no matter what, can you patch the checks? Make use of the strings.
+
+---
+
 As expected, a ZIP `dist_lin.zip`, extracting with with `7z x dist_lin.zip` gives a folder `dist_lin` containing the ELF file `fake_checks_1_linux`.
 
 Let's see in IDA.

@@ -4,6 +4,10 @@
 
 ---
 
+**Challenge**: Change the gun damage to destroy a target in the gun range and reveal the flag.
+
+---
+
 Alright, a `ReArmed_Windows.zip`, extracting it with `7z x ReArmed_Windows.zip` wi- nuh uh I'll be using Window this time. `Extract here` will give the game folder.
 
 Welp, start playing I guess.

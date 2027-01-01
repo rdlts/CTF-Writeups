@@ -4,6 +4,10 @@
 
 ---
 
+**Challenge**: I recovered this binary from a recent security incident. It needs a password, can you crack it?
+
+---
+
 A `xor_warmup_elf.zip` that when extracted will gives, you guess it, the `xor_warmup` ELF.
 
 Throw it into IDA.
@@ -74,6 +78,8 @@ LABEL_4:
 This one:
 
 ```c
+printf(format: "Enter flag: ");
+fflush(stream: stdout);
 if ( fgets(s, n: 128, stream: stdin) == nullptr )
   return 1;
 ```
@@ -87,6 +93,8 @@ v20 = strcspn(s, reject: "\r\n");
 s[v20] = 0;
 if ( v20 == 32 )
 ```
+
+Means the flag is 32 characters.
 
 With that let's look at the main logic:
 
@@ -112,7 +120,7 @@ if (key[i % 6] ^ s[i] != obf_flag[i]) {
 }
 ```
 
-If you know anything about XOR, you'd probably know that: AB̅ + A̅B = A ⊕ B.
+If you know anything about XOR, you'd probably know that: A ⊕ B = C -> C ⊕ B = A.
 
 So just reverse it to get the flag: `key[i % 6] ^ obf_flag[i]`.
 

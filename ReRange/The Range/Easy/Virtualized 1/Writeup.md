@@ -4,6 +4,10 @@
 
 ---
 
+**Challenge**: This program executes a small virtual machine. Understand the instruction set to recover the flag.
+
+---
+
 A ZIP file `dist.zip`, extracting with `7z x dist.zip` pumps out a folder `dist` with an ELF `virtualized_1`.
 
 Another victim of IDA.
@@ -147,7 +151,7 @@ while (i < 84) {
 
 `flag[256]` seems to be the length of the flag, and the `flag` starts from 1, as `flag[256]++` runs first.
 
-So if I simplify it, the condition is:
+So simplifying it down, the condition is:
 - `current == 3`: NOP.
 - `current == 1`: Add the character to the flag.
 - Anything else: Exit.
@@ -181,6 +185,12 @@ ReRange{vm_5tat3_n07_5td0ut_d5V
 
 That format... can't be right...
 
+...
+
+...
+
+...
+
 Ok, after a bit of looking (and maybe bruteforcing the last part of the flag...), I've noticed that...
 
 ![fix your chall!!!](./broken-chall.png)
@@ -194,6 +204,8 @@ Soooooooo just by changing the order of that specific 1 and 3 I got the flag.
 ### Flag: ReRange{vm_5tat3_n07_5td0ut_d5b}
 
 ---
+
+### Trivia
 
 The first time doing this challenge I just use `pwndbg` put a break at the end of `sub_1186` to try and see if I can get the flag lol.
 

@@ -1,5 +1,9 @@
 # Audio_Workstation
 
+### Date: 14/12/2026
+
+---
+
 **Challenge**: The studio lights are still on. One more session before dawn.
 
 **Author**: Zac

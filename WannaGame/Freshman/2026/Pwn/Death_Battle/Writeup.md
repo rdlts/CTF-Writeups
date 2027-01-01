@@ -1,5 +1,9 @@
 # Death_Battle
 
+### Date: 14/12/2026
+
+---
+
 **Challenge**: The crowd is roaring. Your story begins now.
 
 **Author**: Zac

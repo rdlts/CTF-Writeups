@@ -4,6 +4,10 @@
 
 ---
 
+**Challenge**: Find the player coordinates in memory and change them to get out of the map and find the flag.
+
+---
+
 A `ReArmed_Windows.zip` that when- ok this folder is the exact same stuff from the last 2 challenges.
 
 Alright, the challenge suggests me to change player coordinates with Cheat Engine, but nah, I'd rather build my own noclip over downloading that adware.

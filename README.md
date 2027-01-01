@@ -3,9 +3,11 @@
 
 I'll use just use this as a place to dump my writeups.
 
-┌── [ Writeups ]
+Writeups written in Vietnamese will have a [VI] mark.
+
+┌──[ Writeups ]
 │
-├── WannaGame
+├── WannaGame [VI]
 │   └── Freshman
 │       └── 2026
 │           ├── <a href="./WannaGame/Freshman/2026/Note/Note.md">Note</a>
@@ -38,7 +40,8 @@ I'll use just use this as a place to dump my writeups.
 │   │   │   ├── <a href="./ReRange/The Range/Easy/Schrodinger’s Binary 1/Writeup.md">Schrodinger’s Binary 1</a>
 │   │   │   └── <a href="./ReRange/The Range/Easy/Virtualized 1/Writeup.md">Virtualized 1</a>
 │   │   ├── Medium
-│   │   │   └── <a href="./ReRange/The Range/Medium/XOR Warmup/Writeup.md">XOR Warmup</a>
+│   │   │   ├── <a href="./ReRange/The Range/Medium/XOR Warmup/Writeup.md">XOR Warmup</a>
+│   │   │   └── <a href="./ReRange/The Range/Medium/Fake Checks 2/Writeup.md">Fake Checks 2</a>
 │   │   └── Hard
 │   │       └── Empty :(
 │   ├── Game Hacking

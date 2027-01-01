@@ -4,6 +4,10 @@
 
 ---
 
+**Challenge**: This program checks your input by “decrypting” the hardcoded ciphertext.
+
+---
+
 Okay, the challenge gives a `single_byte_xor.zip`, and like tradition, `7z x single_byte_xor.zip` spits out the `single_byte_xor` ELF.
 
 Into IDA.

@@ -4,6 +4,10 @@
 
 ---
 
+**Challenge**: Did you know that some python executables can be decompiled back into the *original* source code? [pyinstxtractor-ng](https://github.com/pyinstxtractor/pyinstxtractor-ng?tab=readme-ov-file) is a quick and easy way to extract files from a pyinstaller archive.
+
+---
+
 The challenge gives `secure.exe`, an EXE this time. And as the name suggests, we need to unpack the EXE due to it being packed by PyInstaller. I'll be using `pyinstxtractor-ng`.
 
 ```sh

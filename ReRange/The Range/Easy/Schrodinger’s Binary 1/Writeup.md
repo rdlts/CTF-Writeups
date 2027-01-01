@@ -4,6 +4,10 @@
 
 ---
 
+**Challenge**: To run this executable use a debugger. To crash this executable use a debugger. Bypass the anti debugging trick.
+
+---
+
 This challenge only has an EXE `schrodingers_binary.exe`, so `pwndbg` is out of the table...
 
 IDA still works well though!

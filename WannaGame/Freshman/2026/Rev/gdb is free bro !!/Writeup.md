@@ -1,5 +1,9 @@
 # gdb is free bro !!
 
+### Date: 13/12/2026
+
+---
+
 **Challenge**: do you know how to use gdb ?
 
 **Author**: devobass, vtnam

@@ -4,6 +4,10 @@
 
 ---
 
+**Challenge**: This executable contains another executable. The flag logic lives in the embedded program. Extract it.
+
+---
+
 The challenge provides a ZIP file called `dropper_1_lin.zip`. Extracting it with `7z x dropper_1_lin.zip` gives me a folder named `dropper_1_lin`, which contains the`dropper_1` ELF file, the start of the challenge.
 
 Let's inspect it with IDA.

@@ -4,6 +4,10 @@
 
 ---
 
+**Challenge**: I know the answer to the meaning of life. I don’t know why this script keeps telling me I’m wrong. There must be a bug, can you fix it? Its left me *deflated*.
+
+---
+
 The challenge gives me a `2_stages-1.zip`, and extracting it with `7z x 2_stages-1.zip` will provides a singular `2_stages.py` file.
 
 Welp, let's see the code then.

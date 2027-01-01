@@ -1,5 +1,9 @@
 # Very_easy_bit_logic
 
+### Date: 13/12/2026
+
+---
+
 **Challenge**: In the kingdom of eternal night, love is not always TRUE. Sometimes, you just need to XOR the right heart.
 
 **Author**: Kotoha
